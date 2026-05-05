@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1E1E1E"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Service Status Card -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/service_status_card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardBackgroundColor="#2A2A2A"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                android:gravity="center_vertical">
+
+                <View
+                    android:id="@+id/status_indicator"
+                    android:layout_width="12dp"
+                    android:layout_height="12dp"
+                    android:background="#FF0000" />
+
+                <TextView
+                    android:id="@+id/status_text"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Service Status: Stopped"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:layout_marginStart="12dp" />
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- API Configuration Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="API Configuration"
+            android:textColor="#00D4AA"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/setting_api_url"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="API Address"
+            android:textColorHint="#888888"
+            android:textColor="#FFFFFF"
+            android:background="#2A2A2A"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"
+            android:inputType="textUri"
+            android:singleLine="true" />
+
+        <EditText
+            android:id="@+id/setting_api_key"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="API Key"
+            android:textColorHint="#888888"
+            android:textColor="#FFFFFF"
+            android:background="#2A2A2A"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"
+            android:inputType="textPassword"
+            android:singleLine="true" />
+
+        <EditText
+            android:id="@+id/setting_model_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Model Name"
+            android:textColorHint="#888888"
+            android:textColor="#FFFFFF"
+            android:background="#2A2A2A"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"
+            android:inputType="text"
+            android:singleLine="true" />
+
+        <EditText
+            android:id="@+id/setting_max_tokens"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Max Tokens"
+            android:textColorHint="#888888"
+            android:textColor="#FFFFFF"
+            android:background="#2A2A2A"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"
+            android:inputType="number"
+            android:singleLine="true" />
+
+        <EditText
+            android:id="@+id/setting_temperature"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Temperature 0.0-2.0"
+            android:textColorHint="#888888"
+            android:textColor="#FFFFFF"
+            android:background="#2A2A2A"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"
+            android:inputType="numberDecimal"
+            android:singleLine="true" />
+
+        <!-- Action Buttons Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Actions"
+            android:textColor="#00D4AA"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_restart_service"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Restart Service"
+            android:layout_marginBottom="8dp"
+            app:backgroundTint="#00D4AA"
+            app:cornerRadius="8dp"
+            android:textColor="#1E1E1E" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_clear_cache"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Clear Cache"
+            android:layout_marginBottom="8dp"
+            app:backgroundTint="#444444"
+            app:cornerRadius="8dp"
+            android:textColor="#FFFFFF" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_view_logs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View Logs"
+            android:layout_marginBottom="8dp"
+            app:backgroundTint="#444444"
+            app:cornerRadius="8dp"
+            android:textColor="#FFFFFF" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_save_settings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Settings"
+            android:layout_marginBottom="8dp"
+            app:backgroundTint="#2D5F8A"
+            app:cornerRadius="8dp"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+</ScrollView>
